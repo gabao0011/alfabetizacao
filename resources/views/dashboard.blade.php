@@ -39,7 +39,7 @@
                             @foreach($alunos as $aluno)
                                 <div class="border rounded-lg p-4">
                                     <p class="font-medium text-gray-800">{{ $aluno->nome }}</p>
-                                    <p class="text-sm text-gray-500">Nível {{ $aluno->nivel_atual }}</p>
+                                    <p class="text-sm text-gray-500">{{ $aluno->nivelPsicogenese() }}</p>
                                     <p class="text-sm text-gray-400">{{ $aluno->respostas_count }} respostas</p>
                                 </div>
                             @endforeach

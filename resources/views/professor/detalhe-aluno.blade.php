@@ -20,7 +20,7 @@
                     </div>
                     <div>
                         <p class="text-sm text-gray-500">Nível Atual</p>
-                        <p class="text-lg font-bold text-indigo-600">{{ $aluno->nivel_atual }}</p>
+                        <p class="text-lg font-bold text-indigo-600">{{ $aluno->nivelPsicogenese() }}</p>
                     </div>
                     <div>
                         <p class="text-sm text-gray-500">Aproveitamento</p>

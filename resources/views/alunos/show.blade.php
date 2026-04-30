@@ -9,7 +9,7 @@
                 <div class="p-6">
                     <div class="grid grid-cols-3 gap-4 text-center">
                         <div class="bg-blue-50 rounded-lg p-4">
-                            <p class="text-3xl font-bold text-blue-600">{{ $aluno->nivel_atual }}</p>
+                            <p class="text-xl font-bold text-blue-600">{{ $aluno->nivelPsicogenese() }}</p>
                             <p class="text-sm text-gray-500">Nível Atual</p>
                         </div>
                         <div class="bg-green-50 rounded-lg p-4">

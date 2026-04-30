@@ -46,13 +46,18 @@
                         </div>
                     </div>
 
-                    {{-- Level badge --}}
-                    <div class="inline-block mb-8 px-6 py-3 rounded-full text-lg font-bold
-                        @if($nivel === 'Avançado') bg-yellow-100 text-yellow-800
-                        @elseif($nivel === 'Intermediário') bg-blue-100 text-blue-800
-                        @else bg-gray-100 text-gray-800
-                        @endif">
-                        Nível: {{ $nivel }}
+                    {{-- Level badge (Psicogênese) --}}
+                    @php
+                        $nivelCores = [
+                            'Garatuja' => 'bg-gray-100 text-gray-800',
+                            'Pré-silábico' => 'bg-orange-100 text-orange-800',
+                            'Silábico' => 'bg-blue-100 text-blue-800',
+                            'Silábico-alfabético' => 'bg-purple-100 text-purple-800',
+                            'Alfabético' => 'bg-yellow-100 text-yellow-800',
+                        ];
+                    @endphp
+                    <div class="inline-block mb-8 px-6 py-3 rounded-full text-lg font-bold {{ $nivelCores[$nivel] ?? 'bg-gray-100 text-gray-800' }}">
+                        📝 {{ $nivel }}
                     </div>
 
                     {{-- Actions --}}

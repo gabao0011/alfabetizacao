@@ -132,13 +132,10 @@ class JogoController extends Controller
         $percentual = $total > 0 ? round(($acertos / $total) * 100) : 0;
         $respostas = session('jogo_respostas', []);
 
-        $nivel = 'Iniciante';
-        if ($percentual >= 80) {
-            $nivel = 'Avançado';
+        if ($percentual >= 80 && $aluno->nivel_atual < 5) {
             $aluno->increment('nivel_atual');
-        } elseif ($percentual >= 50) {
-            $nivel = 'Intermediário';
         }
+        $nivel = $aluno->nivelPsicogenese();
 
         session()->forget([
             'jogo_atividade_id', 'jogo_aluno_id', 'jogo_questoes',

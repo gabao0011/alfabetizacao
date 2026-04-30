@@ -26,7 +26,7 @@
                                    class="border-2 border-gray-200 hover:border-indigo-500 rounded-xl p-6 text-center transition hover:shadow-lg">
                                     <div class="text-4xl mb-2">👦</div>
                                     <p class="font-bold text-gray-800">{{ $aluno->nome }}</p>
-                                    <p class="text-sm text-gray-500">Nível {{ $aluno->nivel_atual }}</p>
+                                    <p class="text-sm text-gray-500">{{ $aluno->nivelPsicogenese() }}</p>
                                     @if($aluno->idade)
                                         <p class="text-xs text-gray-400">{{ $aluno->idade }} anos</p>
                                     @endif

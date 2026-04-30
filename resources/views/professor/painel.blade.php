@@ -50,7 +50,7 @@
                                     <tr>
                                         <td class="px-6 py-4 font-medium text-gray-900">{{ $aluno->nome }}</td>
                                         <td class="px-6 py-4 text-center">
-                                            <span class="px-2 py-1 text-xs rounded-full bg-indigo-100 text-indigo-800">{{ $aluno->nivel_atual }}</span>
+                                            <span class="px-2 py-1 text-xs rounded-full bg-indigo-100 text-indigo-800">{{ $aluno->nivelPsicogenese() }}</span>
                                         </td>
                                         <td class="px-6 py-4 text-center text-gray-500">{{ $total }}</td>
                                         <td class="px-6 py-4 text-center text-green-600 font-medium">{{ $aluno->acertos_count }}</td>

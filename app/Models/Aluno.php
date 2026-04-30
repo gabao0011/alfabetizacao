@@ -46,4 +46,17 @@ class Aluno extends Model
         }
         return round(($this->totalAcertos() / $total) * 100, 1);
     }
+
+    public static array $niveisPsicogenese = [
+        1 => 'Garatuja',
+        2 => 'Pré-silábico',
+        3 => 'Silábico',
+        4 => 'Silábico-alfabético',
+        5 => 'Alfabético',
+    ];
+
+    public function nivelPsicogenese(): string
+    {
+        return self::$niveisPsicogenese[$this->nivel_atual] ?? 'Alfabético';
+    }
 }

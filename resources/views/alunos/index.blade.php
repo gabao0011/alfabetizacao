@@ -36,7 +36,7 @@
                                         <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">{{ $aluno->nome }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap text-gray-500">{{ $aluno->idade ?? '-' }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap">
-                                            <span class="px-2 py-1 text-xs rounded-full bg-indigo-100 text-indigo-800">Nível {{ $aluno->nivel_atual }}</span>
+                                            <span class="px-2 py-1 text-xs rounded-full bg-indigo-100 text-indigo-800">{{ $aluno->nivelPsicogenese() }}</span>
                                         </td>
                                         <td class="px-6 py-4 whitespace-nowrap text-right text-sm">
                                             <a href="{{ route('alunos.show', $aluno) }}" class="text-indigo-600 hover:text-indigo-900 mr-3">Ver</a>

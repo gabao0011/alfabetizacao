@@ -133,7 +133,7 @@ class DatabaseSeeder extends Seeder
         Questao::create([
             'atividade_id' => $a3->id,
             'pergunta' => 'Qual palavra começa com a letra B?',
-            'imagem' => '🔤',
+            'imagem' => '🔊',
             'resposta_correta' => 'bola',
             'opcoes' => ['bola', 'sapo', 'gato', 'lua'],
         ]);
@@ -141,7 +141,7 @@ class DatabaseSeeder extends Seeder
         Questao::create([
             'atividade_id' => $a3->id,
             'pergunta' => 'Qual palavra começa com a letra M?',
-            'imagem' => '🔤',
+            'imagem' => '🔊',
             'resposta_correta' => 'mapa',
             'opcoes' => ['pato', 'mapa', 'fada', 'rato'],
         ]);
@@ -149,7 +149,7 @@ class DatabaseSeeder extends Seeder
         Questao::create([
             'atividade_id' => $a3->id,
             'pergunta' => 'Qual palavra começa com a letra C?',
-            'imagem' => '🔤',
+            'imagem' => '🔊',
             'resposta_correta' => 'casa',
             'opcoes' => ['rato', 'bola', 'casa', 'dedo'],
         ]);
@@ -157,7 +157,7 @@ class DatabaseSeeder extends Seeder
         Questao::create([
             'atividade_id' => $a3->id,
             'pergunta' => 'Qual palavra começa com a letra P?',
-            'imagem' => '🔤',
+            'imagem' => '🔊',
             'resposta_correta' => 'pato',
             'opcoes' => ['gato', 'mala', 'pato', 'fogo'],
         ]);
@@ -165,7 +165,7 @@ class DatabaseSeeder extends Seeder
         Questao::create([
             'atividade_id' => $a3->id,
             'pergunta' => 'Qual palavra começa com a letra F?',
-            'imagem' => '🔤',
+            'imagem' => '🔊',
             'resposta_correta' => 'fada',
             'opcoes' => ['dado', 'fada', 'lua', 'rio'],
         ]);
